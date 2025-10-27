@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Hi, i'm OLUJIDE MARY👋
+Data Analytic student| Excel| SQL
 <!--
 **OlujideMaryOluwaseun55/OlujideMaryOluwaseun55** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
